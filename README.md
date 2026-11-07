@@ -1,11 +1,16 @@
-# SvelteGames
+# SimpleBits
 
-A website dedicated for my browser games.
+A website dedicated for my own browser games made in C.
+
+Formerly known as "Svelte Games".
 
 ## Updates
 
 Versioning is done using "npm version [new-version] --git-tag-version false".
 Updates follow this format: `[major change].[minor change]`, and minor updates always start with 1.
+
+update 10.1:
+- Changed the name to "Simple Bits".
 
 update 9.1:
 - Made brand new repository.
