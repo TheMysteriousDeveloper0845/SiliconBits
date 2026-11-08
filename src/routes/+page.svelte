@@ -6,7 +6,7 @@
 </script>
 
 <svelte:head>
-  <title>Simple Bits</title> 
+  <title>Silicon Bits</title> 
 </svelte:head>
 
 <section id="gameSelection">

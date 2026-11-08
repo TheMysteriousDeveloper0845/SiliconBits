@@ -2,7 +2,7 @@
 	let { children } = $props();
 </script>
 
-<header><a href="/"><h1>Simple Bits</h1></a></header>
+<header><a href="/"><h1>Silicon Bits</h1></a></header>
 <main>{@render children()}</main>
 <footer>
   <span>
