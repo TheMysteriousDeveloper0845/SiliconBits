@@ -9,6 +9,9 @@ Formerly known as "Svelte Games".
 Versioning is done using "npm version [new-version] --git-tag-version false".
 Updates follow this format: `[major change].[minor change]`, and minor updates always start with 1.
 
+update 10.3:
+- Added script for adsense.
+
 update 10.2:
 - Changed the name to "Silicons Bits".
 

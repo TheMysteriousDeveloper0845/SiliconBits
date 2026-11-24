@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
 
-	let { data }: {data: {gameId:string, title:string, description: string, jsLoc: string}} = $props();
+	const { data }: {data: {gameId:string, title:string, description: string, jsLoc: string}} = $props();
 
   onMount(()=> {
     //@ts-ignore
