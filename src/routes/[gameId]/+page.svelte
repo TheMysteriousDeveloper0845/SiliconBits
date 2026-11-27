@@ -5,14 +5,23 @@
 
   onMount(()=> {
     //@ts-ignore
-    let curCanvas: HTMLCanvasElement = document.getElementById("canvas");
+    const curCanvas: HTMLCanvasElement = document.getElementById("canvas");
+    const origGetContext = curCanvas.getContext.bind(curCanvas);
+    curCanvas.getContext = ((type: string, attrs?: any) => {
+      if (type === 'webgl' || type === 'webgl2') attrs = { ...attrs, alpha: false };
+      return origGetContext(type as any, attrs);
+    }) as typeof curCanvas.getContext;
+    
     //@ts-ignore
-    window.Module={canvas: curCanvas};
+    window.Module = {canvas: curCanvas};
     const script = document.createElement('script');
     script.src = data.jsLoc;
     document.body.appendChild(script);
     document.title = data.title;
+
     curCanvas.addEventListener('keydown', (e) => e.preventDefault());
+    curCanvas.focus();
+
     return () => window.location.reload();
   });
 

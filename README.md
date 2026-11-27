@@ -9,6 +9,10 @@ Formerly known as "Svelte Games".
 Versioning is done using "npm version [new-version] --git-tag-version false".
 Updates follow this format: `[major change].[minor change]`, and minor updates always start with 1.
 
+update 10.5:
+- Updated `TrafficSpring`.
+- Fixed rendering issue for translucent pixels.
+
 update 10.4:
 - Added `ads.txt`.
 
