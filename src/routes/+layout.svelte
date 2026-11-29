@@ -56,13 +56,12 @@
 
 <style>
   :root{
-    --header-height: 100px;
     --text-color: #eee;
     --main-font: "Patrick Hand"
   }
 
   header{
-    height: var(--header-height);
+    height: 100px;
     border-bottom: solid 3px black;
     display: flex;
     align-items: center;
@@ -91,7 +90,6 @@
 
   main{
     font-family: var(--main-font);
-    min-height: calc(100vh - var(--header-height));
   }
 
   dialog {
@@ -167,7 +165,6 @@
     grid-template-columns: 50% 50%;
     padding: 20px 10px 30px;
     align-items: start;
-    margin-top: 20px;
       
     #contactAndDonate div {
       border-radius: 10px;

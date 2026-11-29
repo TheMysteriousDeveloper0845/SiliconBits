@@ -46,6 +46,7 @@
       justify-content: flex-start;
     }
     aside{
+      min-height: calc(100vh -100px); /*100px is header height*/
       background-color: #333;
       border: black 2px solid;
       width: 160px;
