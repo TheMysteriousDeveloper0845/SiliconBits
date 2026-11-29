@@ -22,6 +22,9 @@
     curCanvas.addEventListener('keydown', (e) => e.preventDefault());
     curCanvas.focus();
 
+    //@ts-ignore
+    (adsbygoogle = window.adsbygoogle || []).push({});
+
     return () => window.location.reload();
   });
 
@@ -35,6 +38,19 @@
     <h2>{data.title}</h2>
     <div>{@html data.description}</div>
   </aside>
+</section>
+
+<section style="width: 100%; padding: 20px 0px">
+  <div id="adcontainer">
+    <ins 
+      class="adsbygoogle"
+      style="display:block"
+      data-ad-client="ca-pub-4860967711062471"
+      data-ad-slot="1515076236"
+      data-ad-format="auto"
+      data-full-width-responsive="true"
+    ></ins>
+  </div>
 </section>
 
 <style>
@@ -83,5 +99,13 @@
         }
       }
     }
+  }
+
+  #adcontainer{
+    background-color: #333;
+    border: black 2px solid;
+    margin: 0px auto;
+    overflow-x: auto;
+    max-width: 95%;
   }
 </style>

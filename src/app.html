@@ -6,7 +6,22 @@
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+		<script 
+			async 
+			src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4860967711062471" 
+			crossorigin="anonymous"
+		></script>
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<script>
+			const editable = el => el instanceof Element && el.matches("input, textarea, [contenteditable]");
+
+			// Block emscripten's key listener from ever seeing keys typed in a field
+			for (const type of ["keydown", "keyup", "keypress"]) {
+				window.addEventListener(type, e => {
+					if (editable(e.target)) e.stopImmediatePropagation();
+				}, true);
+			}
+		</script>
 		%sveltekit.head%
 	</head>
 	<body data-sveltekit-preload-data="hover" style="margin: 0px;background-color: #444;">
