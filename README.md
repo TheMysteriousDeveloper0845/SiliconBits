@@ -9,6 +9,10 @@ Formerly known as "Svelte Games".
 Versioning is done using "npm version [new-version] --git-tag-version false".
 Updates follow this format: `[major change].[minor change]`, and minor updates always start with 1.
 
+update 11.2:
+- Updated `trainTracks`.
+- Footer, contact and donate buttons are spaced evenly now.
+
 update 11.1:
 - Added ads section
 - Added `Contact` and `Donate` buttons in the footer.

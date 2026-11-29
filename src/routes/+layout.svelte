@@ -48,7 +48,7 @@
     &nbsp;&nbsp;<a href='https://www.raylib.com/' target="_blank"><img height="15" width="15" src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/raylib.svg" alt=""/>&nbsp;Raylib library</a>
     &nbsp;&nbsp;<a href="https://webassembly.org/" target="_blank"><img height="15" width="15" src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/webassembly.svg" alt=""/>&nbsp;WebAssembly</a>
   </div>
-  <div style="display: flex; justify-content: space-around;" id="contactAndDonate">
+  <div style="display: flex; justify-content: space-evenly;" id="contactAndDonate">
     <div><button onclick={()=>document.querySelector("dialog")?.showModal()}><img src="/envelope.png" alt=""/>Contact</button></div>
     <div><a href="https://ko-fi.com/themysteriousdeveloper" target="_blank"><img src="/kofi.png" alt=""/>Donate</a></div>
   </div>
