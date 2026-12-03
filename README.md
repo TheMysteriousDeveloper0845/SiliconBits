@@ -9,6 +9,9 @@ Formerly known as "Svelte Games".
 Versioning is done using "npm version [new-version] --git-tag-version false".
 Updates follow this format: `[major change].[minor change]`, and minor updates always start with 1.
 
+update 11.5:
+- Replaced `Platform Shooters` with `Two Stick Killers`.
+
 update 11.4:
 - Updated `Game Of Life`.
 
