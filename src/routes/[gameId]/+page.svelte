@@ -2,7 +2,12 @@
   import { onMount } from 'svelte';
 
 	const { data }: {data: {gameId:string, title:string, description: string, jsLoc: string}} = $props();
-
+  
+  let onMountDone = $state(false);
+  $effect(() => {
+    //@ts-ignore
+    if (onMountDone) (adsbygoogle = window.adsbygoogle || []).push({});
+  });
   onMount(()=> {
     //@ts-ignore
     const curCanvas: HTMLCanvasElement = document.getElementById("canvas");
@@ -22,8 +27,7 @@
     curCanvas.addEventListener('keydown', (e) => e.preventDefault());
     curCanvas.focus();
 
-    //@ts-ignore
-    (adsbygoogle = window.adsbygoogle || []).push({});
+    onMountDone = true;
 
     return () => window.location.reload();
   });
@@ -44,12 +48,12 @@
   <div id="adcontainer">
     <ins 
       class="adsbygoogle"
-      style="display:block"
+      style="display:block; text-align:center;"
+      data-ad-layout="in-article"
+      data-ad-format="fluid"
       data-ad-client="ca-pub-4860967711062471"
-      data-ad-slot="1515076236"
-      data-ad-format="auto"
-      data-full-width-responsive="true"
-    ></ins>
+      data-ad-slot="6823528647">
+    </ins>
   </div>
 </section>
 
@@ -63,10 +67,14 @@
 
     #gameContainer{
       box-sizing: border-box;
-      overflow-x: auto;
+      flex: 0 1 auto;
+      min-width: 0;
+      max-width: 100%;
 
       #canvas{
         display: block;
+        max-width: 100%;
+        height: auto;
 
         &:focus{
           outline: none;
@@ -107,5 +115,6 @@
     margin: 0px auto;
     overflow-x: auto;
     max-width: 95%;
+    min-height: 100px;
   }
 </style>
