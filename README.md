@@ -9,6 +9,9 @@ Formerly known as "Svelte Games".
 Versioning is done using "npm version [new-version] --git-tag-version false".
 Updates follow this format: `[major change].[minor change]`, and minor updates always start with 1.
 
+update 12.2:
+- Updated `trainTracks`.
+
 update 12.1:
 - Added support for mobile, so playable games will be available if on mobile. 
 - Home page has different ad style depending on mobile or desktop.
